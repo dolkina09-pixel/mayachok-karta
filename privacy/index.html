@@ -53,9 +53,10 @@
 <p>Маячок не має власного сервера з вашими даними. Щоб шукати адреси й будувати маршрути, коли є інтернет, він звертається до сервісів нижче. Надсилається лише те, що потрібно для запиту. Ім'я, телефон, e-mail чи рекламні ідентифікатори не надсилаються.</p>
 <table>
 <tr><th>Сервіс</th><th>Навіщо</th><th>Що отримує</th></tr>
-<tr><td>Photon (komoot)</td><td>пошук адрес і місць; назви вулиць і орієнтири біля поворотів</td><td>текст пошуку; приблизне місце (~1 км); точні координати поворотів вашого маршруту; ваше поточне місце, коли ви обираєте «Їдете іншою дорогою?»</td></tr>
+<tr><td>Stadia Maps (США)</td><td>основний пошук адрес і місць; маршрути; світлофори, мости й смуги вздовж маршруту</td><td>текст пошуку й приблизне місце (~1 км); точні координати старту (зазвичай ваше поточне місце), проміжних точок і фінішу; напрямок руху; лінія маршруту</td></tr>
+<tr><td>Photon (komoot)</td><td>додатковий пошук (інші написання назв, станції метро); назви вулиць і орієнтири біля поворотів</td><td>текст пошуку; приблизне місце (~1 км); точні координати поворотів вашого маршруту; ваше поточне місце, коли ви обираєте «Їдете іншою дорогою?»</td></tr>
 <tr><td>Nominatim (OpenStreetMap)</td><td>запасний пошук, коли ви натискаєте «Шукати»</td><td>текст пошуку, межі Київської області</td></tr>
-<tr><td>OSRM, routing.openstreetmap.de, Valhalla (FOSSGIS)</td><td>маршрут; світлофори, мости й смуги вздовж маршруту</td><td>точні координати старту (зазвичай ваше поточне місце), проміжних точок і фінішу; напрямок руху; лінія маршруту</td></tr>
+<tr><td>OSRM, routing.openstreetmap.de, Valhalla (FOSSGIS)</td><td>лише запасні: маршрут, якщо Stadia Maps недоступний</td><td>точні координати старту (зазвичай ваше поточне місце), проміжних точок і фінішу; напрямок руху; лінія маршруту</td></tr>
 <tr><td>Overpass API (OpenStreetMap)</td><td>орієнтири вздовж маршруту (АЗС, ТЦ, світлофори)</td><td>точки вздовж маршруту (приблизно кожні 250 м) і точки поворотів</td></tr>
 <tr><td>Mapillary (Meta)</td><td>фото складних перехресть; самі фото завантажуються з серверів Meta</td><td>ділянки навколо поворотів маршруту</td></tr>
 <tr><td>Apple Maps</td><td>показ карти на екрані телефону й машини</td><td>ділянка карти, яку ви переглядаєте (за правилами Apple)</td></tr>
@@ -85,7 +86,7 @@
 
 <h2>Зміни</h2>
 <p>Якщо політика зміниться, ми оновимо цю сторінку й дату вгорі.</p>
-<p class="dim">Картографічні дані © учасники OpenStreetMap, ліцензія ODbL. Фото перехресть — Mapillary, CC BY-SA.</p>
+<p class="dim">Картографічні дані © учасники OpenStreetMap, ліцензія ODbL. Пошук і маршрути — © Stadia Maps. Фото перехресть — Mapillary, CC BY-SA.</p>
 </section>
 
 <hr>
@@ -116,9 +117,10 @@
 <p>Mayachok has no server of its own storing your data. To search for addresses and build routes when online, it contacts the services below. Only what each request needs is sent. Your name, phone number, e-mail or advertising identifiers are never sent.</p>
 <table>
 <tr><th>Service</th><th>Purpose</th><th>Receives</th></tr>
-<tr><td>Photon (komoot)</td><td>address and place search; street names and landmarks near turns</td><td>search text; approximate location (~1 km); exact coordinates of turns on your route; your current position when you choose "Taking another road?"</td></tr>
+<tr><td>Stadia Maps (USA)</td><td>main address and place search; routes; traffic lights, bridges and lanes along the route</td><td>search text and approximate location (~1 km); exact coordinates of the start (usually your current position), via points and destination; direction of travel; the route line</td></tr>
+<tr><td>Photon (komoot)</td><td>extra search (other spellings, metro stations); street names and landmarks near turns</td><td>search text; approximate location (~1 km); exact coordinates of turns on your route; your current position when you choose "Taking another road?"</td></tr>
 <tr><td>Nominatim (OpenStreetMap)</td><td>backup search when you tap "Search"</td><td>search text, Kyiv region bounds</td></tr>
-<tr><td>OSRM, routing.openstreetmap.de, Valhalla (FOSSGIS)</td><td>routes; traffic lights, bridges and lanes along the route</td><td>exact coordinates of the start (usually your current position), via points and destination; direction of travel; the route line</td></tr>
+<tr><td>OSRM, routing.openstreetmap.de, Valhalla (FOSSGIS)</td><td>backup only: routes when Stadia Maps is unavailable</td><td>exact coordinates of the start (usually your current position), via points and destination; direction of travel; the route line</td></tr>
 <tr><td>Overpass API (OpenStreetMap)</td><td>landmarks along the route (fuel stations, malls, traffic lights)</td><td>points along your route (about every 250 m) and turn points</td></tr>
 <tr><td>Mapillary (Meta)</td><td>photos of complex junctions; images are downloaded from Meta's servers</td><td>areas around the turns of your route</td></tr>
 <tr><td>Apple Maps</td><td>showing the map on the phone and car screen</td><td>the map area you are viewing (under Apple's terms)</td></tr>
@@ -148,7 +150,7 @@
 
 <h2>Changes</h2>
 <p>If this policy changes, we will update this page and the date at the top.</p>
-<p class="dim">Map data © OpenStreetMap contributors, ODbL. Junction photos — Mapillary, CC BY-SA.</p>
+<p class="dim">Map data © OpenStreetMap contributors, ODbL. Search and routing © Stadia Maps. Junction photos — Mapillary, CC BY-SA.</p>
 </section>
 </main>
 </body>
