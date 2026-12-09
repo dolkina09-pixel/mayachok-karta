@@ -769,6 +769,7 @@
         { id: "botsad", name: "\u0411\u043E\u0442\u0430\u043D\u0456\u0447\u043D\u0438\u0439 \u0441\u0430\u0434 \u0456\u043C\u0435\u043D\u0456 \u0413\u0440\u0438\u0448\u043A\u0430", kind: "\u043F\u0430\u0440\u043A", icon: "\u{1F333}", aliases: ["\u0431\u043E\u0442\u0430\u043D\u0438\u0447\u0435\u0441\u043A\u0438\u0439 \u0441\u0430\u0434", "\u0431\u043E\u0442\u0430\u043D\u0456\u0447\u043D\u0438\u0439 \u0441\u0430\u0434", "\u0431\u043E\u0442\u0441\u0430\u0434", "\u0431\u043E\u0442\u0441\u0430\u0434 \u0433\u0440\u0438\u0448\u043A\u043E"], query: "\u041D\u0430\u0446\u0456\u043E\u043D\u0430\u043B\u044C\u043D\u0438\u0439 \u0431\u043E\u0442\u0430\u043D\u0456\u0447\u043D\u0438\u0439 \u0441\u0430\u0434 \u0456\u043C\u0435\u043D\u0456 \u0413\u0440\u0438\u0448\u043A\u0430" },
         { id: "mariinskyi", name: "\u041C\u0430\u0440\u0456\u0457\u043D\u0441\u044C\u043A\u0438\u0439 \u043F\u0430\u0440\u043A", kind: "\u043F\u0430\u0440\u043A", icon: "\u{1F333}", aliases: ["\u043C\u0430\u0440\u0438\u0438\u043D\u0441\u043A\u0438\u0439 \u043F\u0430\u0440\u043A", "\u043C\u0430\u0440\u0456\u0457\u043D\u0441\u044C\u043A\u0438\u0439 \u043F\u0430\u0440\u043A"], query: "\u041C\u0430\u0440\u0456\u0457\u043D\u0441\u044C\u043A\u0438\u0439 \u043F\u0430\u0440\u043A" },
         // ---- лікарні ----
+        { id: "kpi", name: "\u041A\u041F\u0406 \u0456\u043C. \u0406\u0433\u043E\u0440\u044F \u0421\u0456\u043A\u043E\u0440\u0441\u044C\u043A\u043E\u0433\u043E", kind: "\u0443\u043D\u0456\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442", icon: "\u{1F393}", aliases: ["\u043A\u043F\u0438", "\u043A\u043F\u0456", "kpi", "\u043F\u043E\u043B\u0438\u0442\u0435\u0445", "\u043F\u043E\u043B\u0456\u0442\u0435\u0445", "\u043F\u043E\u043B\u0438\u0442\u0435\u0445\u043D\u0438\u0447\u0435\u0441\u043A\u0438\u0439 \u0438\u043D\u0441\u0442\u0438\u0442\u0443\u0442", "\u043F\u043E\u043B\u0456\u0442\u0435\u0445\u043D\u0456\u0447\u043D\u0438\u0439 \u0456\u043D\u0441\u0442\u0438\u0442\u0443\u0442", "\u043A\u0438\u0457\u0432\u0441\u044C\u043A\u0430 \u043F\u043E\u043B\u0456\u0442\u0435\u0445\u043D\u0456\u043A\u0430", "\u043A\u0438\u0435\u0432\u0441\u043A\u0438\u0439 \u043F\u043E\u043B\u0438\u0442\u0435\u0445"], query: "\u041A\u041F\u0406 \u0456\u043C. \u0406\u0433\u043E\u0440\u044F \u0421\u0456\u043A\u043E\u0440\u0441\u044C\u043A\u043E\u0433\u043E" },
         { id: "okhmatdyt", name: "\u041E\u0445\u043C\u0430\u0442\u0434\u0438\u0442", kind: "\u043B\u0456\u043A\u0430\u0440\u043D\u044F", icon: "\u{1F3E5}", aliases: ["\u043E\u0445\u043C\u0430\u0442\u0434\u0435\u0442", "\u043E\u0445\u043C\u0430\u0442\u0434\u0438\u0442"], query: "\u041E\u0445\u043C\u0430\u0442\u0434\u0438\u0442" },
         { id: "oleksandrivska", name: "\u041E\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u0440\u0456\u0432\u0441\u044C\u043A\u0430 \u043B\u0456\u043A\u0430\u0440\u043D\u044F", kind: "\u043B\u0456\u043A\u0430\u0440\u043D\u044F", icon: "\u{1F3E5}", aliases: ["\u0430\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u0440\u043E\u0432\u0441\u043A\u0430\u044F \u0431\u043E\u043B\u044C\u043D\u0438\u0446\u0430", "\u043E\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u0440\u0456\u0432\u0441\u044C\u043A\u0430 \u043B\u0456\u043A\u0430\u0440\u043D\u044F"], query: "\u041E\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u0440\u0456\u0432\u0441\u044C\u043A\u0430 \u043A\u043B\u0456\u043D\u0456\u0447\u043D\u0430 \u043B\u0456\u043A\u0430\u0440\u043D\u044F" }
       ];
@@ -993,6 +994,7 @@
         "gidropark": { lat: 50.45923, lon: 30.56797 },
         "botsad": { lat: 50.42027, lon: 30.56518 },
         "mariinskyi": { lat: 50.44452, lon: 30.54141 },
+        "kpi": { lat: 50.44865, lon: 30.46066 },
         "okhmatdyt": { lat: 50.4543, lon: 30.51031 },
         "oleksandrivska": { lat: 50.43941, lon: 30.5289 }
       };
@@ -7539,14 +7541,15 @@ C3	\u0412\u043E\u043A\u0437\u0430\u043B\u044C\u043D\u0430\u044F \u043F\u043B\u04
     let online = d.mergeDirectory(dir, rankResults(d.relabel(raw2), query, near));
     const zhk = localZhk(query, near);
     const metroHits = localMetro(query, near);
-    const settle = parseMetro(query) != null ? [...metroHits, ...localPlaces(query, near)] : [...localPlaces(query, near), ...metroHits];
+    const saidMetro = parseMetro(query) != null || METRO_WORD.test(query);
+    const settle = saidMetro ? [...metroHits, ...localPlaces(query, near)] : [...localPlaces(query, near), ...metroHits];
     if (settle.length) {
       const same = (o) => settle.some((p) => distance(p, o) < 3e3 && o.title.toLowerCase().includes(p.title.toLowerCase()));
       online = online.filter((o) => !same(o));
     }
     const zk = (s) => s.title.toLowerCase();
     const online2 = online.filter((o) => !zhk.some((z) => distance(z, o) < 400 && (o.kind === "\u0416\u041A" || o.kind === "\u043C\u0456\u043A\u0440\u043E\u0440\u0430\u0439\u043E\u043D" || zk(o).includes(zk(z)))));
-    const local = parseMetro(query) != null && metroHits.length ? [] : await localStreets(query, near);
+    const local = saidMetro && metroHits.length ? [] : await localStreets(query, near);
     const zFirst = zhk.filter((z) => z.sure), zLater = zhk.filter((z) => !z.sure);
     if (!local.length) return [...settle, ...zFirst, ...online2.slice(0, 2), ...zLater, ...online2.slice(2)];
     online = online2;
@@ -7561,7 +7564,7 @@ C3	\u0412\u043E\u043A\u0437\u0430\u043B\u044C\u043D\u0430\u044F \u043F\u043B\u04
     try {
       const { METRO: METRO2 } = (init_metroData(), __toCommonJS(metroData_exports));
       const { streetScore: streetScore2 } = (init_streetIndex(), __toCommonJS(streetIndex_exports));
-      const said = parseMetro(query);
+      const said = parseMetro(query) ?? (METRO_WORD.test(query) ? query.replace(METRO_WORD_G, " ") : null);
       const q = (said ?? query).replace(/[«»"]/g, " ").replace(/\s+/g, " ").trim();
       if (q.length < 3 || /\d/.test(q)) return [];
       const out = [];
@@ -7569,7 +7572,7 @@ C3	\u0412\u043E\u043A\u0437\u0430\u043B\u044C\u043D\u0430\u044F \u043F\u043B\u04
         const names = [n, ...alt.split("|").filter(Boolean)].map((x) => x.replace(/[«»"]/g, ""));
         const full = names.some((x) => {
           const a = streetScore2(x, q), b = streetScore2(toUkrainian(q), x);
-          return a.score > 0 && !a.fuzzy && b.score > 0;
+          return a.score > 0 && !a.fuzzy && (b.score > 0 || said != null);
         });
         if (!full) continue;
         const at = { lat, lon };
@@ -7633,6 +7636,8 @@ C3	\u0412\u043E\u043A\u0437\u0430\u043B\u044C\u043D\u0430\u044F \u043F\u043B\u04
         }
         hits = hits.filter((x, k) => hits.findIndex((y) => y.h.street === x.h.street) === k).slice(0, 4);
       }
+      const words2 = query.trim().split(/\s+/).filter((w) => /[a-zа-яіїєґ]/i.test(w)).length;
+      if (words2 > 1 && !/\d/.test(query)) hits = hits.filter(({ h }) => !h.fuzzy);
       return hits.map(({ h, was }) => {
         const at = { lat: h.at[0], lon: h.at[1] };
         const approx = h.approx ? h.approx.how === "variant" ? `\u2116${h.approx.asked} \u043D\u0435\u043C\u0430\u0454 \u043D\u0430 \u043A\u0430\u0440\u0442\u0456 \u2014 \u0432\u0435\u0434\u0443 \u0434\u043E ${h.house} (\u043F\u043E\u0440\u0443\u0447)` : `\u2116${h.approx.asked} \u043D\u0435\u043C\u0430\u0454 \u043D\u0430 \u043A\u0430\u0440\u0442\u0456 \u2014 \u043F\u0440\u0438\u0431\u043B\u0438\u0437\u043D\u043E, \u043C\u0456\u0436 \u0441\u0443\u0441\u0456\u0434\u043D\u0456\u043C\u0438 \u0431\u0443\u0434\u0438\u043D\u043A\u0430\u043C\u0438` : "";
@@ -7771,7 +7776,7 @@ C3	\u0412\u043E\u043A\u0437\u0430\u043B\u044C\u043D\u0430\u044F \u043F\u043B\u04
     }
     return [...out].sort((a, b) => a.length - b.length);
   }
-  var REGIONS, KINDS, LATIN, QNOISE, METRO_RE, WORDS, NAMES, CACHE, TTL, nomiChain, nomiLast, LAYER_KIND, RAION, safe, SETTLEMENT_WORDS, TYPE_WORDS, KNOWN, LAT2CYR2, CYR2LAT, NOISE2;
+  var REGIONS, KINDS, LATIN, QNOISE, METRO_RE, METRO_WORD, METRO_WORD_G, WORDS, NAMES, CACHE, TTL, nomiChain, nomiLast, LAYER_KIND, RAION, safe, SETTLEMENT_WORDS, TYPE_WORDS, KNOWN, LAT2CYR2, CYR2LAT, NOISE2;
   var init_search = __esm({
     "src/search.ts"() {
       init_api();
@@ -7876,6 +7881,8 @@ C3	\u0412\u043E\u043A\u0437\u0430\u043B\u044C\u043D\u0430\u044F \u043F\u043B\u04
       };
       QNOISE = /^(вулиця|вул|улица|ул|проспект|просп|бульвар|площа|київ|киев|kyiv|kiev|nails?|salon|салон|кафе|cafe|тц|трц|бц|жк|mall|торговий|торговый|центр|ресторан|магазин|супермаркет)$/i;
       METRO_RE = /^\s*(станц(ия|ія)\s+метро|ст\.?\s*м\.?|метро|м\.)\s*/i;
+      METRO_WORD = /(^|\s)(метро|станція|станция)(?=\s|$)/i;
+      METRO_WORD_G = /(^|\s)(метро|станція|станция)(?=\s|$)/gi;
       WORDS = [
         [/(^|\s)(улица|ул\.?)(?=\s|$)/giu, "$1\u0432\u0443\u043B\u0438\u0446\u044F"],
         [/(^|\s)(проспект|пр-т|просп\.?)(?=\s|$)/giu, "$1\u043F\u0440\u043E\u0441\u043F\u0435\u043A\u0442"],
@@ -7896,6 +7903,7 @@ C3	\u0412\u043E\u043A\u0437\u0430\u043B\u044C\u043D\u0430\u044F \u043F\u043B\u04
       NAMES = [
         [/крещатик/gi, "\u0425\u0440\u0435\u0449\u0430\u0442\u0438\u043A"],
         [/воздухофлот/gi, "\u041F\u043E\u0432\u0456\u0442\u0440\u043E\u0444\u043B\u043E\u0442"],
+        [/счастлив/gi, "\u0429\u0430\u0441\u043B\u0438\u0432"],
         [/харьковск/gi, "\u0425\u0430\u0440\u043A\u0456\u0432\u0441\u044C\u043A"],
         [/днепр/gi, "\u0414\u043D\u0456\u043F\u0440"],
         [/левобережн/gi, "\u041B\u0456\u0432\u043E\u0431\u0435\u0440\u0435\u0436\u043D"],
