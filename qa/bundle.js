@@ -7735,6 +7735,7 @@ C3	\u0412\u043E\u043A\u0437\u0430\u043B\u044C\u043D\u0430\u044F \u043F\u043B\u04
     const paid = (v) => stadiaAllow("geocode") ? safe(getJson(stadiaUrl(v, region, near, typing)).then(parseStadia)) : Promise.resolve([]);
     let merged = mergeUnique([await paid(q)]);
     if (uk !== q && merged.length < 3) merged = mergeUnique([merged, await paid(uk)]);
+    if (known && known !== q && merged.length < 3) merged = mergeUnique([merged, await paid(known)]);
     if (merged.length < 3) {
       const lists = await Promise.all(variants.map((v) => safe(getJson(photonUrl(v, region, near)).then(parsePhoton))));
       merged = mergeUnique([merged, ...lists]);
@@ -7945,6 +7946,8 @@ C3	\u0412\u043E\u043A\u0437\u0430\u043B\u044C\u043D\u0430\u044F \u043F\u043B\u04
         [/^(гу+л+і?и?вер|gul+iver)$/i, "Gulliver"],
         [/^(аркад[иі]я|arkad[iy]a)$/i, "\u0410\u0440\u043A\u0430\u0434\u0456\u044F"],
         [/^(оушен|океан)\s*плаза$/i, "Ocean Plaza"],
+        [/^(метро\s*)?(кэш|кеш|cash)\s*(энд|енд|and|&|н)?\s*(керри|кері|кэри|carry)$/i, "METRO Cash & Carry"],
+        [/^(ікеа|икеа|ikea)$/i, "IKEA"],
         [/^лавина(\s*мол+)?$/i, "Lavina Mall"],
         [/^р[иі]вер\s*мол+$/i, "River Mall"],
         [/^др[иі]м\s*таун$/i, "Dream Town"],
