@@ -7544,6 +7544,12 @@ C3	\u0412\u043E\u043A\u0437\u0430\u043B\u044C\u043D\u0430\u044F \u043F\u043B\u04
     const saidMetro = parseMetro(query) != null || METRO_WORD.test(query);
     const settle = saidMetro ? [...metroHits, ...localPlaces(query, near)] : [...localPlaces(query, near), ...metroHits];
     if (settle.length) {
+      for (const p of settle) {
+        if (p.kind === "\u043C\u0435\u0442\u0440\u043E") continue;
+        const twin = online.find((o) => distance(p, o) < 3e3 && o.title.toLowerCase() === p.title.toLowerCase() && /район/.test(o.subtitle ?? ""));
+        const raion = twin?.subtitle?.split(/,\s*/).find((x) => /район/.test(x));
+        if (raion) p.subtitle = `${raion}, \u041A\u0438\u0457\u0432\u0441\u044C\u043A\u0430 \u043E\u0431\u043B\u0430\u0441\u0442\u044C`;
+      }
       const same = (o) => settle.some((p) => distance(p, o) < 3e3 && o.title.toLowerCase().includes(p.title.toLowerCase()));
       online = online.filter((o) => !same(o));
     }
