@@ -1,0 +1,25 @@
+name: qa-data
+on:
+  push:
+    branches: [qa-tmp]
+    paths: ['.github/workflows/qa-data.yml', 'qa/extract.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: qa-tmp }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
+      - run: wget -q https://download.geofabrik.de/europe/ukraine-latest.osm.pbf -O ua.pbf
+      - run: osmium extract -b 29.85,49.95,31.25,50.95 ua.pbf -o kyiv.pbf --overwrite
+      - run: osmium tags-filter kyiv.pbf w/highway=*  -o roads.pbf --overwrite && osmium export roads.pbf -f geojsonseq -o roads.geojsonseq --geometry-types=linestring
+      - run: osmium tags-filter kyiv.pbf nwr/railway=station nwr/station=subway nwr/public_transport=station -o st.pbf --overwrite && osmium export st.pbf -f geojsonseq -o st.geojsonseq
+      - run: python3 qa/extract.py
+      - run: |
+          git config user.name "qa-bot"; git config user.email "qa-bot@users.noreply.github.com"
+          git add qa/renames.json qa/metro.json
+          git commit -m "qa: дані перейменувань і метро" || true
+          git push
